@@ -2,25 +2,30 @@
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Agency - Start Bootstrap Theme</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Bravyn — an influencer marketing agency that creates movements, sparks conversations, and shapes culture." />
+        <meta name="author" content="Bravyn" />
+        <meta property="og:title" content="Bravyn — We Move Culture." />
+        <meta property="og:description" content="Influencer marketing that feels real. We create movements, not just campaigns." />
+        <meta property="og:type" content="website" />
+        <title>Bravyn — We Move Culture.</title>
         <!-- Favicon-->
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Preconnect for performance -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous" defer></script>
         <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Slab:wght@100;300;400;700&display=swap" rel="stylesheet" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
     </head>
     <body id="page-top">
         <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav" aria-label="Main navigation">
             <div class="container">
-                <a class="navbar-brand" href="#page-top"><h1 href="#">bravyn.</h1></a>
+                <a class="navbar-brand" href="#page-top" aria-label="Bravyn home"><span class="brand-text">bravyn.</span></a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
                     Menu
                     <i class="fas fa-bars ms-1"></i>
@@ -36,58 +41,59 @@
             </div>
         </nav>
         <!-- Masthead-->
-        <header class="masthead">
+        <header class="masthead" role="banner">
             <div class="container">
-                <div class="masthead-heading">We move culture.</div>
-                <a class="btn btn-primary btn-xl text-uppercase" href="#services">Tell Me More</a>
+                <div class="masthead-heading reveal-fade">We move culture.</div>
+                <a class="btn btn-primary btn-xl text-uppercase reveal-fade reveal-delay-1" href="#services">Tell Me More</a>
             </div>
         </header>
         <!-- Services-->
-        <section class="page-section" id="services">
+        <main>
+        <section class="page-section" id="services" aria-labelledby="services-heading">
             <div class="container">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase">Services</h2>
+                <div class="text-center reveal-up">
+                    <h2 class="section-heading text-uppercase" id="services-heading">Services</h2>
                     <h3 class="section-subheading text-muted">At bravyn., we don't just market brands — we create movements. We spark conversations that shape culture and define brand</h3>
                 </div>
                 <div class="row text-center">
-                    <div class="col-md-4">
+                    <div class="col-md-4 reveal-up">
                         <span>
-                            <img class="services-img rounded-circle" src="assets/img/services/1.jpg"/>
+                            <img class="services-img rounded-circle" src="assets/img/services/1.jpg" alt="Content Creation" loading="lazy" />
                         </span>
                         <h4 class="my-3">Content Creation</h4>
-                        <p class="text-muted">We work closely with creators and brands to produce content that feels genuine and engaging. From social reels to product shoots, we focus on visuals and storytelling that not only look good but also reflect your brand’s identity in a meaningful way.</p>
+                        <p class="text-muted">We work closely with creators and brands to produce content that feels genuine and engaging. From social reels to product shoots, we focus on visuals and storytelling that not only look good but also reflect your brand's identity in a meaningful way.</p>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-4 reveal-up reveal-delay-1">
                         <span>
-                            <img class="services-img rounded-circle" src="assets/img/services/2.jpg"/>
+                            <img class="services-img rounded-circle" src="assets/img/services/2.jpg" alt="Influencer Vetting" loading="lazy" />
                         </span>
                         <h4 class="my-3">Influencer Vetting</h4>
-                        <p class="text-muted">Not every influencer is the right fit — and that’s okay. We carefully evaluate creators based on their audience, engagement, and style to make sure they align with your goals. It’s about finding the right people who truly connect with their community.</p>
+                        <p class="text-muted">Not every influencer is the right fit — and that's okay. We carefully evaluate creators based on their audience, engagement, and style to make sure they align with your goals. It's about finding the right people who truly connect with their community.</p>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-4 reveal-up reveal-delay-2">
                         <span>
-                            <img class="services-img rounded-circle" src="assets/img/services/3.jpg"/>
+                            <img class="services-img rounded-circle" src="assets/img/services/3.jpg" alt="Performance Analysis" loading="lazy" />
                         </span>
                         <h4 class="my-3">Performance Analysis</h4>
-                        <p class="text-muted">We keep a close eye on how your campaigns are doing, from impressions to clicks and conversions. Our goal is to learn what’s working, improve what isn’t, and help your brand grow with every step forward — always backed by data.</p>
+                        <p class="text-muted">We keep a close eye on how your campaigns are doing, from impressions to clicks and conversions. Our goal is to learn what's working, improve what isn't, and help your brand grow with every step forward — always backed by data.</p>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-4 reveal-up">
                         <span>
-                            <img class="services-img rounded-circle" src="assets/img/services/4.jpg"/>
+                            <img class="services-img rounded-circle" src="assets/img/services/4.jpg" alt="Brand Building" loading="lazy" />
                         </span>
                         <h4 class="my-3">Brand Building</h4>
-                        <p class="text-muted">We help shape your brand into something consistent and recognizable — whether that’s through visuals, tone of voice, or overall online presence. It’s a collaborative process, and we’re here to make sure your message lands clearly with your audience.</p>
+                        <p class="text-muted">We help shape your brand into something consistent and recognizable — whether that's through visuals, tone of voice, or overall online presence. It's a collaborative process, and we're here to make sure your message lands clearly with your audience.</p>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-4 reveal-up reveal-delay-1">
                         <span>
-                            <img class="services-img rounded-circle" src="assets/img/services/5.jpg"/>
+                            <img class="services-img rounded-circle" src="assets/img/services/5.jpg" alt="Growth Hacking" loading="lazy" />
                         </span>
                         <h4 class="my-3">Growth Hacking</h4>
                         <p class="text-muted">We experiment with creative strategies to help your brand gain momentum. From viral content to smart platform tactics, we look for ways to grow quickly without losing sight of long-term value.</p>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-4 reveal-up reveal-delay-2">
                         <span>
-                            <img class="services-img rounded-circle" src="assets/img/services/6.jpg"/>
+                            <img class="services-img rounded-circle" src="assets/img/services/6.jpg" alt="Market Research" loading="lazy" />
                         </span>
                         <h4 class="my-3">Market Research</h4>
                         <p class="text-muted">Understanding the market is the foundation of everything we do. We take time to explore trends, audience behavior, and competitor strategies to make sure your campaigns are grounded in real insights — not assumptions.</p>
@@ -96,70 +102,70 @@
             </div>
         </section>
         <!-- Portfolio Grid-->
-        <section class="page-section" id="portfolio">
+        <section class="page-section" id="portfolio" aria-labelledby="portfolio-heading">
             <div class="container">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase" style="padding-bottom: 20px;">Case Studies</h2>
+                <div class="text-center reveal-up">
+                    <h2 class="section-heading text-uppercase" id="portfolio-heading" style="padding-bottom: 20px;">Case Studies</h2>
                 </div>
                 <div class="row">
-                    <div class="col-lg-4 col-sm-6 mb-4">
+                    <div class="col-lg-4 col-sm-6 mb-4 reveal-up">
                         <!-- Portfolio item 1-->
-                        <div class="portfolio-item">
-                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal1">
-                                <div class="portfolio-hover">
+                        <article class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal1" aria-label="View UrbanCore case study">
+                                <div class="portfolio-hover" aria-hidden="true">
                                     <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
                                 </div>
-                                <img class="img-fluid" src="assets/img/portfolio/1.jpg" alt="..." />
+                                <img class="img-fluid" src="assets/img/portfolio/1.jpg" alt="UrbanCore — Streetwear Meets City Culture" loading="lazy" />
                             </a>
                             <div class="portfolio-caption">
                                 <div class="portfolio-caption-heading">UrbanCore</div>
                                 <div class="portfolio-caption-subheading text-muted">Streetwear Meets City Culture</div>
                             </div>
-                        </div>
+                        </article>
                     </div>
-                    <div class="col-lg-4 col-sm-6 mb-4">
+                    <div class="col-lg-4 col-sm-6 mb-4 reveal-up reveal-delay-1">
                         <!-- Portfolio item 2-->
-                        <div class="portfolio-item">
-                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal2">
-                                <div class="portfolio-hover">
+                        <article class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal2" aria-label="View Suné case study">
+                                <div class="portfolio-hover" aria-hidden="true">
                                     <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
                                 </div>
-                                <img class="img-fluid" src="assets/img/portfolio/2.jpg" alt="..." />
+                                <img class="img-fluid" src="assets/img/portfolio/2.jpg" alt="Suné — Beauty in Motion" loading="lazy" />
                             </a>
                             <div class="portfolio-caption">
                                 <div class="portfolio-caption-heading">Suné</div>
                                 <div class="portfolio-caption-subheading text-muted">Beauty in Motion</div>
                             </div>
-                        </div>
+                        </article>
                     </div>
-                    <div class="col-lg-4 col-sm-6 mb-4">
+                    <div class="col-lg-4 col-sm-6 mb-4 reveal-up reveal-delay-2">
                         <!-- Portfolio item 3-->
-                        <div class="portfolio-item">
-                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal3">
-                                <div class="portfolio-hover">
+                        <article class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal3" aria-label="View TitanFit case study">
+                                <div class="portfolio-hover" aria-hidden="true">
                                     <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
                                 </div>
-                                <img class="img-fluid" src="assets/img/portfolio/3.jpg" alt="..." />
+                                <img class="img-fluid" src="assets/img/portfolio/3.jpg" alt="TitanFit — Performance With A Pulse" loading="lazy" />
                             </a>
                             <div class="portfolio-caption">
                                 <div class="portfolio-caption-heading">TitanFit</div>
                                 <div class="portfolio-caption-subheading text-muted">Performance With A Pulse</div>
                             </div>
-                        </div>
+                        </article>
                     </div>
                 </div>
             </div>
         </section>
         <!-- About-->
-        <section class="page-section" id="about">
+        <section class="page-section" id="about" aria-labelledby="about-heading">
             <div class="container timeline">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase">About Us</h2>
-                    <h3 class="section-subheading text-muted">“Built on instinct. Refined by intention.”</h3>
+                <div class="text-center reveal-up">
+                    <h2 class="section-heading text-uppercase" id="about-heading">About Us</h2>
+                    <h3 class="section-subheading text-muted">"Built on instinct. Refined by intention."</h3>
                 </div>
-                <ul class="timeline">
-                    <li>
-                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/1.jpg" alt="..." /></div>
+                <ul class="timeline" role="list">
+                    <li class="reveal-up">
+                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/1.jpg" alt="Where We Began" loading="lazy" /></div>
                         <div class="timeline-panel">
                             <div class="timeline-heading" style="color: white;">
                                 <h4 class="subheading">Where We Began</h4>
@@ -167,25 +173,25 @@
                             <div class="timeline-body"><p class="text-muted">Bravyn was born from a simple belief — that brand and creator collaborations should feel real, not forced. We saw too many campaigns chasing trends and missing the mark. So we set out to build something different: an agency rooted in creative clarity, honest results, and cultural relevance.</p></div>
                         </div>
                     </li>
-                    <li class="timeline-inverted">
-                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/2.jpg" alt="..." /></div>
+                    <li class="timeline-inverted reveal-up reveal-delay-1">
+                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/2.jpg" alt="What We Do Differently" loading="lazy" /></div>
                         <div class="timeline-panel">
                             <div class="timeline-heading" style="color: white;">
                                 <h4 class="subheading">What We Do Differently</h4>
                             </div>
-                            <div class="timeline-body"><p class="text-muted">We’re not here to scale fast and lose soul. We’re a small, hands-on team that works closely with each brand to create campaigns that make sense — both visually and strategically. Every creator is handpicked. Every piece of content is intentional. Every result is measured and improved.</p></div>
+                            <div class="timeline-body"><p class="text-muted">We're not here to scale fast and lose soul. We're a small, hands-on team that works closely with each brand to create campaigns that make sense — both visually and strategically. Every creator is handpicked. Every piece of content is intentional. Every result is measured and improved.</p></div>
                         </div>
                     </li>
-                    <li>
-                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/3.jpg" alt="..." /></div>
+                    <li class="reveal-up reveal-delay-2">
+                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/3.jpg" alt="Where We're Headed" loading="lazy" /></div>
                         <div class="timeline-panel">
                             <div class="timeline-heading" style="color: white;">
-                                <h4 class="subheading">Where We’re Headed</h4>
+                                <h4 class="subheading">Where We're Headed</h4>
                             </div>
-                            <div class="timeline-body"><p class="text-muted">We’re still growing — and we like it that way. Bravyn is a work in progress, always learning, always adapting. Our goal is to keep building long-term relationships, keep exploring new creative ground, and keep pushing influencer marketing to be more human, more thoughtful, and more impactful.</p></div>
+                            <div class="timeline-body"><p class="text-muted">We're still growing — and we like it that way. Bravyn is a work in progress, always learning, always adapting. Our goal is to keep building long-term relationships, keep exploring new creative ground, and keep pushing influencer marketing to be more human, more thoughtful, and more impactful.</p></div>
                         </div>
                     </li>
-                    <li class="timeline-inverted">
+                    <li class="timeline-inverted reveal-up reveal-delay-3">
                         <div class="timeline-image">
                             <h4>
                                 Be Part
@@ -199,88 +205,80 @@
                 </ul>
             </div>
         </section>
- 
+
         <!-- Contact-->
-        <section class="page-section" id="contact">
+        <section class="page-section" id="contact" aria-labelledby="contact-heading">
             <div class="container">
-                <div class="text-center">
-                    <h2 class="section-heading text-uppercase">Contact Us</h2>
+                <div class="text-center reveal-up">
+                    <h2 class="section-heading text-uppercase" id="contact-heading">Contact Us</h2>
                     <h3 class="section-subheading text-muted"></h3>
                 </div>
-                <form id="contactForm">
+                <form id="contactForm" novalidate>
                     <div class="row align-items-stretch mb-5">
                         <div class="col-md-6">
                             <div class="form-group">
-                                <!-- Name input-->
-                                <input class="form-control" type="text" name="name" id="name" placeholder="Your Name" data-sb-validations="required">
+                                <label for="name" class="visually-hidden">Your Name</label>
+                                <input class="form-control" type="text" name="name" id="name" placeholder="Your Name" autocomplete="name" required>
                             </div>
                             <div class="form-group">
-                                <!-- Email address input-->
-                                <input class="form-control" type="email" name="_replyto" id="email" placeholder="Your Email" data-sb-validations="required,email">
+                                <label for="email" class="visually-hidden">Your Email</label>
+                                <input class="form-control" type="email" name="_replyto" id="email" placeholder="Your Email" autocomplete="email" required>
                             </div>
                             <div class="form-group mb-md-0">
-                                <!-- Phone number input-->
-                                <input class="form-control" type="tel" name="phone" id="phone" placeholder="Your Phone *" data-sb-validations="required" />
+                                <label for="phone" class="visually-hidden">Your Phone</label>
+                                <input class="form-control" type="tel" name="phone" id="phone" placeholder="Your Phone *" autocomplete="tel" required />
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="form-group form-group-textarea mb-md-0">
-                                <!-- Message input-->
-                                <textarea class="form-control" name="message" id="message" placeholder="Your Message" rows="5" data-sb-validations="required"></textarea></div>
+                                <label for="message" class="visually-hidden">Your Message</label>
+                                <textarea class="form-control" name="message" id="message" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
                         </div>
                     </div>
-                    <div class="text-center">  
+                    <div class="text-center">
                         <button class="btn btn-primary btn-xl text-uppercase" type="submit" id="submit-button">Send Message</button>
                     </div>
                 </form>
-                <div id="form-success">Thank you! We'll be in touch soon.</div>
-                <div id="form-error">Oops! Something went wrong. Please try again.</div>
+                <div id="form-success" role="alert" aria-live="polite">Thank you! We'll be in touch soon.</div>
+                <div id="form-error" role="alert" aria-live="assertive">Oops! Something went wrong. Please try again.</div>
             </div>
         </section>
+        </main>
         <!-- Footer-->
         <footer class="footer py-4">
             <div class="container">
                 <div class="row align-items-center" style="justify-content: space-between;">
-                    <div class="col-lg-4 text-lg-start">Copyright &copy; Bravyn 2025</div>
+                    <div class="col-lg-4 text-lg-start">&copy; Bravyn 2025</div>
                     <div class="col-lg-4 my-3 my-lg-0">
-                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
                     </div>
                 </div>
             </div>
         </footer>
         <!-- Portfolio Modals-->
         <!-- Portfolio item 1 modal popup-->
-        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-labelledby="portfolioModal1Label" aria-hidden="true">
             <div class="modal-dialog">
                 <div class="modal-content">
-                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="close-modal" data-bs-dismiss="modal" role="button" aria-label="Close modal"><img src="assets/img/close-icon.svg" alt="" aria-hidden="true" /></div>
                     <div class="container">
                         <div class="row justify-content-center">
-                            <div class="col-lg-8" >
-                                <div class="modal-body" >
+                            <div class="col-lg-8">
+                                <div class="modal-body">
                                     <!-- Project details-->
-                                    <h2 >UrbanCore – Streetwear Meets City Culture</h2>
-                                    <p class="item-intro text-muted">Launch UrbanCore’s new collection with a cultural edge and drive brand recognition among Gen Z.
-                                    </p>
-                                    <img class="modalImage d-block mx-auto" src="assets/img/portfolio/1.jpg" alt="..." />
+                                    <h2 id="portfolioModal1Label">UrbanCore – Streetwear Meets City Culture</h2>
+                                    <p class="item-intro text-muted">Launch UrbanCore's new collection with a cultural edge and drive brand recognition among Gen Z.</p>
+                                    <img class="modalImage d-block mx-auto" src="assets/img/portfolio/1.jpg" alt="UrbanCore campaign visuals" loading="lazy" />
                                     <p>Bravyn selected 15 niche fashion influencers from New York, Berlin, and London, each known for their unique street style. We crafted bold, noir-themed visuals with strong visual storytelling, including urban shoots, graffiti walls, and stylized slow-motion Reels. We used a mix of Instagram Reels, TikTok challenges, and story takeovers to amplify the release.</p>
                                     <ul class="list-inline">
-                                        <li>
-                                            <strong>Reach: </strong>
-                                                2.1M+ across all platforms
-                                        </li>
-                                        <li>
-                                            <strong>Engagement Rate: </strong>
-                                            8.4% (2.5x industry avg.)
-                                        </li>
-                                        <li>
-                                            <strong>Brand IG follower growth: </strong>
-                                            +17K in 2 weeks
-                                        </li>
+                                        <li><strong>Reach: </strong>2.1M+ across all platforms</li>
+                                        <li><strong>Engagement Rate: </strong>8.4% (2.5x industry avg.)</li>
+                                        <li><strong>Brand IG follower growth: </strong>+17K in 2 weeks</li>
                                     </ul>
                                     <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
-                                        <i class="fas fa-xmark me-1"></i>
+                                        <i class="fas fa-xmark me-1" aria-hidden="true"></i>
                                         Close Project
                                     </button>
                                 </div>
@@ -291,37 +289,27 @@
             </div>
         </div>
         <!-- Portfolio item 2 modal popup-->
-        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-labelledby="portfolioModal2Label" aria-hidden="true">
             <div class="modal-dialog">
                 <div class="modal-content">
-                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="close-modal" data-bs-dismiss="modal" role="button" aria-label="Close modal"><img src="assets/img/close-icon.svg" alt="" aria-hidden="true" /></div>
                     <div class="container">
                         <div class="row justify-content-center">
                             <div class="col-lg-8">
                                 <div class="modal-body">
                                     <!-- Project details-->
-                                    <h2 class="text-uppercase">Suné – Beauty in Motion</h2>
-                                    <p class="item-intro text-muted">Drive awareness for Suné’s new SPF skincare line and shift perception from traditional to luxury-minimal.</p>
-                                    <img class="modalImage d-block mx-auto" src="assets/img/portfolio/2.jpg" alt="..." />
-                                    <p>We activated a mix of macro and micro beauty creators, each with a soft, cinematic content style. The campaign was built around the idea of “SPF as a ritual,” featuring creators applying the product during golden hour in highly aesthetic bathroom setups and outdoor scenes. All visuals maintained a grainy, pastel-toned filter to stay on-brand.</p>
-                                    <ul class="list-inline">            
-                                        <li>
-                                            <strong>Video Views: </strong>
-                                            4.6M total
-                                        </li>
-                                        <li>
-                                            <strong>Conversion Rate from link in bio: </strong>
-                                            5.8%
-                                        </li>
-                                        <li>
-                                            60+ UGC assets created
-                                        </li>
-                                        <li>
-                                            Featured on 3 viral TikTok roundups
-                                        </li>
+                                    <h2 class="text-uppercase" id="portfolioModal2Label">Suné – Beauty in Motion</h2>
+                                    <p class="item-intro text-muted">Drive awareness for Suné's new SPF skincare line and shift perception from traditional to luxury-minimal.</p>
+                                    <img class="modalImage d-block mx-auto" src="assets/img/portfolio/2.jpg" alt="Suné campaign visuals" loading="lazy" />
+                                    <p>We activated a mix of macro and micro beauty creators, each with a soft, cinematic content style. The campaign was built around the idea of "SPF as a ritual," featuring creators applying the product during golden hour in highly aesthetic bathroom setups and outdoor scenes. All visuals maintained a grainy, pastel-toned filter to stay on-brand.</p>
+                                    <ul class="list-inline">
+                                        <li><strong>Video Views: </strong>4.6M total</li>
+                                        <li><strong>Conversion Rate from link in bio: </strong>5.8%</li>
+                                        <li>60+ UGC assets created</li>
+                                        <li>Featured on 3 viral TikTok roundups</li>
                                     </ul>
                                     <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
-                                        <i class="fas fa-xmark me-1"></i>
+                                        <i class="fas fa-xmark me-1" aria-hidden="true"></i>
                                         Close Project
                                     </button>
                                 </div>
@@ -332,33 +320,26 @@
             </div>
         </div>
         <!-- Portfolio item 3 modal popup-->
-        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-labelledby="portfolioModal3Label" aria-hidden="true">
             <div class="modal-dialog">
                 <div class="modal-content">
-                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="close-modal" data-bs-dismiss="modal" role="button" aria-label="Close modal"><img src="assets/img/close-icon.svg" alt="" aria-hidden="true" /></div>
                     <div class="container">
                         <div class="row justify-content-center">
                             <div class="col-lg-8">
                                 <div class="modal-body">
                                     <!-- Project details-->
-                                    <h2 class="text-uppercase">TitanFit – Performance With A Pulse</h2>
-                                    <p class="item-intro text-muted">Launch TitanFit’s newest smart wearable by tapping into fitness creators who inspire performance and lifestyle.</p>
-                                    <img class="modalImage d-block mx-auto" src="assets/img/portfolio/3.jpg" alt="..." />
-                                    <p>We ran a 3-week influencer series: “A Day With Titan,” showcasing creators’ fitness routines, biometric data, and lifestyle integrations. Content was split between hard-hitting gym edits and chill, everyday life scenes — highlighting the duality of the product. We also hosted a live challenge week with giveaways and branded hashtags.</p>
+                                    <h2 class="text-uppercase" id="portfolioModal3Label">TitanFit – Performance With A Pulse</h2>
+                                    <p class="item-intro text-muted">Launch TitanFit's newest smart wearable by tapping into fitness creators who inspire performance and lifestyle.</p>
+                                    <img class="modalImage d-block mx-auto" src="assets/img/portfolio/3.jpg" alt="TitanFit campaign visuals" loading="lazy" />
+                                    <p>We ran a 3-week influencer series: "A Day With Titan," showcasing creators' fitness routines, biometric data, and lifestyle integrations. Content was split between hard-hitting gym edits and chill, everyday life scenes — highlighting the duality of the product. We also hosted a live challenge week with giveaways and branded hashtags.</p>
                                     <ul class="list-inline">
-                                        <li>
-                                            <strong>Campaign Hashtag #TrainWithTitan: </strong>
-                                            9.2M views
-                                        </li>
-                                        <li>
-                                            120K site visits during campaign window
-                                        </li>
-                                        <li>
-                                            Secured partnership with 2 new retail chains due to online demand
-                                        </li>
+                                        <li><strong>Campaign Hashtag #TrainWithTitan: </strong>9.2M views</li>
+                                        <li>120K site visits during campaign window</li>
+                                        <li>Secured partnership with 2 new retail chains due to online demand</li>
                                     </ul>
                                     <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
-                                        <i class="fas fa-xmark me-1"></i>
+                                        <i class="fas fa-xmark me-1" aria-hidden="true"></i>
                                         Close Project
                                     </button>
                                 </div>
@@ -372,7 +353,5 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
-        <!-- SB Forms JS-->
-        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
     </body>
 </html>

@@ -1,4 +1,4 @@
-//Form Validation and Submission
+// Form Validation and Submission
 const form = document.getElementById('contactForm');
 const successMessage = document.getElementById('form-success');
 const errorMessage = document.getElementById('form-error');
@@ -14,7 +14,6 @@ function showMessage(element) {
 function validateForm() {
   const name = document.getElementById('name').value.trim();
   const email = document.getElementById('email').value.trim();
-  const phone = document.getElementById('phone').value.trim();
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   if (!name || !emailRegex.test(email)) {
@@ -34,7 +33,6 @@ form.addEventListener('submit', async (e) => {
 
   const formData = new FormData(form);
 
-  // Disable the button and add spinner
   submitButton.disabled = true;
   const originalText = submitButton.innerHTML;
   submitButton.innerHTML = 'Sending <span class="spinner"></span>';
@@ -43,14 +41,12 @@ form.addEventListener('submit', async (e) => {
     const response = await fetch('https://formspree.io/f/xpwdqdjo', {
       method: 'POST',
       body: formData,
-      headers: {
-        'Accept': 'application/json'
-      }
+      headers: { 'Accept': 'application/json' }
     });
 
     if (response.ok) {
       form.reset();
-      successMessage.textContent = 'Thank you! We\'ll be in touch soon.';
+      successMessage.textContent = "Thank you! We'll be in touch soon.";
       showMessage(successMessage);
     } else {
       throw new Error('Form submission failed');
@@ -59,54 +55,57 @@ form.addEventListener('submit', async (e) => {
     errorMessage.textContent = 'Oops! Something went wrong. Please try again.';
     showMessage(errorMessage);
   } finally {
-    // Re-enable the button and remove spinner
     submitButton.disabled = false;
     submitButton.innerHTML = originalText;
   }
 });
 
-window.addEventListener('DOMContentLoaded', event => {
+window.addEventListener('DOMContentLoaded', () => {
 
-    // Navbar shrink function
-    var navbarShrink = function () {
-        const navbarCollapsible = document.body.querySelector('#mainNav');
-        if (!navbarCollapsible) {
-            return;
-        }
-        if (window.scrollY === 0) {
-            navbarCollapsible.classList.remove('navbar-shrink')
-        } else {
-            navbarCollapsible.classList.add('navbar-shrink')
-        }
+  // Navbar shrink on scroll
+  const navbarShrink = () => {
+    const nav = document.getElementById('mainNav');
+    if (!nav) return;
+    nav.classList.toggle('navbar-shrink', window.scrollY !== 0);
+  };
 
-    };
+  navbarShrink();
+  document.addEventListener('scroll', navbarShrink, { passive: true });
 
-    // Shrink the navbar 
-    navbarShrink();
-
-    // Shrink the navbar when page is scrolled
-    document.addEventListener('scroll', navbarShrink);
-
-    //  Activate Bootstrap scrollspy on the main nav element
-    const mainNav = document.body.querySelector('#mainNav');
-    if (mainNav) {
-        new bootstrap.ScrollSpy(document.body, {
-            target: '#mainNav',
-            rootMargin: '0px 0px -40%',
-        });
-    };
-
-    // Collapse responsive navbar when toggler is visible
-    const navbarToggler = document.body.querySelector('.navbar-toggler');
-    const responsiveNavItems = [].slice.call(
-        document.querySelectorAll('#navbarResponsive .nav-link')
-    );
-    responsiveNavItems.map(function (responsiveNavItem) {
-        responsiveNavItem.addEventListener('click', () => {
-            if (window.getComputedStyle(navbarToggler).display !== 'none') {
-                navbarToggler.click();
-            }
-        });
+  // Bootstrap ScrollSpy
+  const mainNav = document.getElementById('mainNav');
+  if (mainNav) {
+    new bootstrap.ScrollSpy(document.body, {
+      target: '#mainNav',
+      rootMargin: '0px 0px -40%',
     });
+  }
+
+  // Collapse navbar on mobile link click
+  const navbarToggler = document.querySelector('.navbar-toggler');
+  document.querySelectorAll('#navbarResponsive .nav-link').forEach((link) => {
+    link.addEventListener('click', () => {
+      if (window.getComputedStyle(navbarToggler).display !== 'none') {
+        navbarToggler.click();
+      }
+    });
+  });
+
+  // Scroll reveal via Intersection Observer
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: '0px 0px -40px 0px',
+  });
+
+  document.querySelectorAll('.reveal-fade, .reveal-up').forEach((el) => {
+    revealObserver.observe(el);
+  });
 
 });
